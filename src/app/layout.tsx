@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     siteName: "Harshini S Portfolio",
     images: [
       {
-        url: "/profile.jpg",
+        url: "/HARSHINI_profile.jpg",
         width: 800,
         height: 800,
         alt: "Harshini S Portrait",
