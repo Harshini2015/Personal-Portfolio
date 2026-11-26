@@ -169,7 +169,7 @@ export function Hero() {
           >
             <div className="relative w-72 h-72 md:w-80 md:h-80 rounded-[2rem] overflow-hidden border border-violet-100 bg-violet-50">
               <Image
-                src="/profile.jpg"
+                src="/HARSHINI_profile.jpeg"
                 alt="Harshini S"
                 fill
                 priority
